@@ -1,0 +1,21 @@
+# Python ortamı ve önbellek
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Yerel editör ve işletim sistemi dosyaları
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+.env
+.env.*
+
+# Yeniden üretilen sonuçlar ve yerel rapor dosyaları
+/outputs/
+/output/pdf/
+/tmp/
+/BMM4111_Donem_Odevi (f26).pdf
