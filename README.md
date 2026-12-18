@@ -30,6 +30,8 @@ PageValues kullanılmayan akışta lojistik regresyon ve Random Forest için sı
 
 ## Depo içeriği
 
+Rapordaki ek ANN-3 deneyini yeniden üretmek için `ML_INCLUDE_PAGE_VALUES=0` koşulunda `python src/05_ann3_comparison.py` komutunu çalıştırın. Deney dengeli örnek ağırlıklarını ve karar eşiklerini aynı beş CV katında karşılaştırır; ana sınıflandırma modelinin seçimini değiştirmez.
+
 Depo Python betiklerini, bağımlılık listesini ve çalıştırmak için gereken ham CSV'yi içerir. `outputs/` altındaki sonuçlar betiklerle yeniden üretilir. Rapor, dersin Teams teslimi için ayrı hazırlanır.
 
 Veri atfı: Sakar, C. ve Kastro, Y. (2018). *Online Shoppers Purchasing Intention Dataset*. UCI Machine Learning Repository. [DOI 10.24432/C5F88Q](https://doi.org/10.24432/C5F88Q). Veri kümesi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) lisansıyla yayımlanmıştır.

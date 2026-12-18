@@ -9,6 +9,7 @@ __pycache__/
 # Yerel editör ve işletim sistemi dosyaları
 .idea/
 .vscode/
+.codegraph/
 Thumbs.db
 .DS_Store
 .env
